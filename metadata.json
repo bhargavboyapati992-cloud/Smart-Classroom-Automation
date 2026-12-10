@@ -1,0 +1,11 @@
+{
+  "name": "Schola Autonomy — Smart Classroom",
+  "description": "Autonomous two-app university smart classroom with dynamic syllabus ingestion, pre-class prep agents, live interactive whiteboard and voice teaching, rubric-based assessment, and local vision engagement analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
